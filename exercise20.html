@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 250px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+            font-family: sans-serif;
+        }
+
+        th {
+            background-color: #808080;
+            color: white;
+        }
+
+        tr:nth-child(2), tr:nth-child(4) {
+            background-color: yellow;
+        }
+
+        tr:nth-child(3) {
+            background-color: white;
+        }
+
+        .fixed-box {
+            position: fixed;
+            top: 40px;
+            right: 50px;
+            width: 130px;
+            height: 90px;
+            border: 2px solid #4CAF50; /* 綠色邊框 */
+            padding: 10px;
+            background-color: white;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <th>Firstname</th>
+            <th>Lastname</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>3</td>
+        </tr>
+    </table>
+
+    <div class="fixed-box">
+        This div element has position: fixed;
+    </div>
+
+</body>
+</html>
